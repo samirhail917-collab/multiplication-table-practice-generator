@@ -1,0 +1,5 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Multiplication Table Generator</title><style>body{font-family:system-ui,sans-serif;max-width:720px;margin:40px auto;padding:24px;line-height:1.5;color:#1f2328}input,button{font:inherit;padding:10px;margin:6px 6px 6px 0}button{cursor:pointer}#result{font-weight:700;margin-top:16px}</style></head>
+<body><h1>Multiplication Table Generator</h1><p>Enter a whole number to generate its multiplication table up to 12.</p>
+<label>Number <input id="n" type="number" value="7"></label><button id="go">Generate</button><p id="result" aria-live="polite"></p>
+<script>document.getElementById('go').onclick=()=>{const n=+document.getElementById('n').value,r=document.getElementById('result');if(!Number.isFinite(n)){r.textContent='Please enter a number.';return}let lines=[];for(let i=1;i<=12;i++)lines.push(n+' x '+i+' = '+(n*i));r.innerHTML=lines.join('<br>');};</script></body></html>
